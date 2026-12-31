@@ -1598,6 +1598,530 @@ footer{
   transform:translateX(6px);
 }
 
+/* LOGO CAROUSEL PARTNER IMAGE */
+.logo-carousel-item img.carousel-partner-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  flex-shrink: 0;
+}
+
+/* ECOSYSTEM PARTNER BENTO CARD */
+.bento-card--partner {
+  margin-top: 0;
+  padding: 36px 40px;
+  padding-right: 110px;
+  justify-content: space-between;
+  background:
+    radial-gradient(600px circle at 12% 50%, rgba(6, 182, 212, 0.08), transparent 60%),
+    radial-gradient(600px circle at 88% 50%, rgba(168, 85, 247, 0.09), transparent 60%),
+    var(--color-glass-card);
+  border-color: rgba(168, 85, 247, 0.24);
+}
+
+.bento-card--partner::before {
+  background: radial-gradient(600px circle at var(--card-x, 50%) var(--card-y, 50%), rgba(6, 182, 212, 0.45), rgba(168, 85, 247, 0.3) 35%, rgba(249, 115, 22, 0.2) 55%, transparent 72%);
+}
+
+.bento-card--partner:hover {
+  border-color: rgba(168, 85, 247, 0.55);
+  box-shadow:
+    0 30px 60px -15px rgba(0, 0, 0, 0.85),
+    0 0 40px rgba(168, 85, 247, 0.2),
+    0 0 25px rgba(6, 182, 212, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.partner-bento-main {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  position: relative;
+  z-index: 1;
+}
+
+.partner-bento-logo {
+  width: 72px;
+  height: 72px;
+  min-width: 72px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.55),
+    0 0 24px rgba(168, 85, 247, 0.25);
+  background: #000;
+  transition: var(--transition-smooth);
+}
+
+.partner-bento-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bento-card--partner:hover .partner-bento-logo {
+  transform: scale(1.06);
+  box-shadow:
+    0 16px 36px rgba(0, 0, 0, 0.65),
+    0 0 32px rgba(6, 182, 212, 0.35),
+    0 0 28px rgba(168, 85, 247, 0.35);
+}
+
+.partner-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #67e8f9;
+  margin-bottom: 10px;
+}
+
+.partner-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #06b6d4, #a855f7, #f97316);
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.8);
+}
+
+.partner-bento-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.partner-domain-tag {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--color-text-primary);
+  padding: 6px 14px;
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.partner-bento-sub {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* OFFICIAL PARTNERED SOFTWARE SECTION */
+.partners-section {
+  position: relative;
+  padding: 130px 24px;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(168, 85, 247, 0.12), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 15% 80%, rgba(6, 182, 212, 0.09), transparent 65%),
+    radial-gradient(ellipse 50% 45% at 85% 75%, rgba(249, 115, 22, 0.07), transparent 65%),
+    var(--color-bg);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.partners-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.partners-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: rgba(168, 85, 247, 0.12);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  color: #c084fc;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.partner-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 56px;
+  border-radius: 32px;
+  background: rgba(10, 15, 30, 0.78);
+  backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 30px 80px -20px rgba(0, 0, 0, 0.85),
+    0 0 60px rgba(168, 85, 247, 0.12);
+  overflow: hidden;
+  transition: transform 0.25s ease-out, border-color 0.4s ease, box-shadow 0.4s ease;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.partner-card::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: radial-gradient(700px circle at var(--card-x, 50%) var(--card-y, 50%), rgba(6, 182, 212, 0.55), rgba(168, 85, 247, 0.35) 30%, rgba(249, 115, 22, 0.22) 55%, transparent 72%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0.55;
+  transition: opacity 0.4s ease;
+}
+
+.partner-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(600px circle at var(--card-x, 50%) var(--card-y, 50%), rgba(168, 85, 247, 0.08), rgba(6, 182, 212, 0.05) 45%, transparent 75%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.partner-card:hover {
+  border-color: rgba(168, 85, 247, 0.42);
+  box-shadow:
+    0 40px 100px -20px rgba(0, 0, 0, 0.9),
+    0 0 70px rgba(168, 85, 247, 0.22),
+    0 0 40px rgba(6, 182, 212, 0.14);
+}
+
+.partner-card:hover::before,
+.partner-card:hover::after {
+  opacity: 1;
+}
+
+.partner-card.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.partner-card.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.partner-visual {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 28px;
+  border-radius: 26px;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.04) 0%, rgba(3, 7, 18, 0.6) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  text-align: center;
+}
+
+.partner-logo-stage {
+  position: relative;
+  width: 176px;
+  height: 176px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.partner-logo-glow {
+  position: absolute;
+  inset: -18px;
+  border-radius: 44px;
+  background: conic-gradient(from 0deg, #06b6d4, #3b82f6, #a855f7, #ec4899, #f97316, #10b981, #06b6d4);
+  filter: blur(28px);
+  opacity: 0.48;
+  animation: partnerGlowSpin 12s linear infinite;
+}
+
+@keyframes partnerGlowSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.partner-logo-frame {
+  position: relative;
+  z-index: 1;
+  width: 164px;
+  height: 164px;
+  border-radius: 36px;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 22px 48px -12px rgba(0, 0, 0, 0.9);
+  transition: var(--transition-smooth);
+}
+
+.partner-card:hover .partner-logo-frame {
+  transform: scale(1.04) translateY(-4px);
+}
+
+.partner-logo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.partner-visual-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: 6px;
+}
+
+.partner-visual-link {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: #67e8f9;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.partner-visual-link:hover {
+  color: #fff;
+}
+
+.partner-handshake {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  width: 100%;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  letter-spacing: 0.4px;
+}
+
+.partner-handshake img {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.partner-handshake-x {
+  color: var(--color-text-secondary);
+  font-family: var(--font-mono);
+}
+
+.partner-details {
+  position: relative;
+  z-index: 1;
+}
+
+.partner-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.partner-details h3 {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.5vw, 46px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.05;
+  background: linear-gradient(135deg, #ffffff 10%, #e0e7ff 55%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.partner-verified-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+}
+
+.partner-lead {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+  margin-bottom: 30px;
+  max-width: 640px;
+}
+
+.partner-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+.partner-feature {
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: var(--transition-smooth);
+}
+
+.partner-feature:hover {
+  background: rgba(255, 255, 255, 0.045);
+  border-color: rgba(103, 232, 249, 0.3);
+  transform: translateY(-2px);
+}
+
+.partner-feature-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.partner-feature-head svg {
+  color: #67e8f9;
+  flex-shrink: 0;
+}
+
+.partner-feature h4 {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.partner-feature p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.partner-feature code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #67e8f9;
+  background: rgba(6, 182, 212, 0.1);
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+
+.partner-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn-partner-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 38%, #a855f7 72%, #f97316 100%);
+  box-shadow: 0 12px 30px -10px rgba(168, 85, 247, 0.55);
+  transition: var(--transition-smooth);
+}
+
+.btn-partner-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 44px -10px rgba(6, 182, 212, 0.45), 0 0 32px rgba(168, 85, 247, 0.45);
+}
+
+.btn-partner-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: var(--transition-smooth);
+}
+
+.btn-partner-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* INLINE FORM FEEDBACK */
+.form-status {
+  display: none;
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+}
+
+.form-status.visible {
+  display: block;
+}
+
+@media(max-width: 992px) {
+  .partner-card {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 36px;
+  }
+
+  .bento-card--full {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-right: 40px;
+  }
+
+  .partner-bento-meta {
+    align-items: flex-start;
+    padding-right: 60px;
+  }
+}
+
 /* MOBILE & RESPONSIVE LAYOUT OPTIMIZATIONS (FLAWLESS COHESION) */
 @media(max-width: 992px) {
   .bento-card--large, .bento-card--medium {
@@ -1796,6 +2320,62 @@ footer{
     grid-template-columns: 1fr !important;
     gap: 30px;
   }
+
+  .partners-section {
+    padding: 80px 16px;
+  }
+
+  .partner-card {
+    padding: 26px 20px;
+    border-radius: 24px;
+    gap: 28px;
+  }
+
+  .partner-visual {
+    padding: 28px 18px;
+  }
+
+  .partner-logo-stage {
+    width: 136px;
+    height: 136px;
+    margin-bottom: 20px;
+  }
+
+  .partner-logo-frame {
+    width: 128px;
+    height: 128px;
+    border-radius: 28px;
+  }
+
+  .partner-features {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .partner-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-partner-primary,
+  .btn-partner-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .bento-card--partner {
+    padding: 24px;
+  }
+
+  .partner-bento-main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .partner-bento-meta {
+    padding-right: 52px;
+  }
 }
 </style>
 </head>
@@ -1825,6 +2405,7 @@ footer{
   <div class="navbar-links">
     <a href="#hero" class="nav-link">Home</a>
     <a href="#ecosystem" class="nav-link">Products</a>
+    <a href="#partners" class="nav-link">Partners</a>
     <a href="#compliance" class="nav-link">Security</a>
     <a href="#testimonials" class="nav-link">Testimonials</a>
     <a href="#contact" class="nav-link">Contact</a>
@@ -1891,6 +2472,11 @@ footer{
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         <span>Sovereign OS Compliant</span>
       </div>
+      <!-- Item 7: NeTuArk Official Partner -->
+      <div class="logo-carousel-item">
+        <img src="netuark.jpg" alt="NeTuArk" class="carousel-partner-logo">
+        <span>NeTuArk Partner</span>
+      </div>
 
       <!-- Duplicates for Infinite Loop -->
       <div class="logo-carousel-item">
@@ -1916,6 +2502,10 @@ footer{
       <div class="logo-carousel-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         <span>Sovereign OS Compliant</span>
+      </div>
+      <div class="logo-carousel-item">
+        <img src="netuark.jpg" alt="NeTuArk" class="carousel-partner-logo">
+        <span>NeTuArk Partner</span>
       </div>
     </div>
   </div>
@@ -1947,7 +2537,7 @@ footer{
         <div class="bento-card-footer">
           <div class="bento-card-stats">
             <div class="bento-stat-item">
-              <span class="bento-stat-val" data-target="100000" data-suffix="k+">100k+</span>
+              <span class="bento-stat-val" data-target="100" data-suffix="k+">100k+</span>
               <span class="bento-stat-lbl">Active Users</span>
             </div>
             <div class="bento-stat-item">
@@ -1986,6 +2576,30 @@ footer{
           <div class="bento-card-arrow">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </div>
+        </div>
+      </a>
+
+      <!-- NeTuArk (Official Partnered Software Full Card) -->
+      <a href="#partners" class="bento-card bento-card--full bento-card--partner">
+        <div class="partner-bento-main">
+          <div class="partner-bento-logo">
+            <img src="netuark.jpg" alt="NeTuArk Logo">
+          </div>
+          <div class="bento-card-body">
+            <div class="partner-eyebrow">
+              <span class="partner-eyebrow-dot"></span>
+              <span>Official Partnered Software</span>
+            </div>
+            <h3>NeTuArk</h3>
+            <p>The proof-of-work network and community hub for engineers, founders, and builders who build in public. Seamlessly partnered with the Beeta OS ecosystem.</p>
+          </div>
+        </div>
+        <div class="partner-bento-meta">
+          <span class="partner-domain-tag">netuark.pages.dev</span>
+          <span class="partner-bento-sub">Verified Ecosystem Partner</span>
+        </div>
+        <div class="bento-card-arrow">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </div>
       </a>
     </div>
@@ -2096,7 +2710,7 @@ console.log(`Sandbox created. ID: ${sandbox.id}`);</code></pre>
         <span>Minimal footprint, delivering 30% higher frame rates</span>
       </div>
     </div>
-    <a class="product-cta" href="https://beetaos.pages.dev/" target="_blank">
+    <a class="product-cta" href="https://beetaos.pages.dev/" target="_blank" rel="noopener noreferrer">
       Explore Beeta OS
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
     </a>
@@ -2114,7 +2728,7 @@ console.log(`Sandbox created. ID: ${sandbox.id}`);</code></pre>
     <p>Premium open-source client applications developed natively for Beeta OS to streamline complex remote work, design collaborations, and coding sessions.</p>
 
     <div class="apps-grid" style="margin-bottom: 35px;">
-      <a class="app-card" href="https://nbheditor.netlify.app" target="_blank">
+      <a class="app-card" href="https://nbheditor.netlify.app" target="_blank" rel="noopener noreferrer">
         <div class="app-icon">
           <svg viewBox="0 0 24 24" fill="currentColor">
             <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/>
@@ -2126,7 +2740,7 @@ console.log(`Sandbox created. ID: ${sandbox.id}`);</code></pre>
         </div>
         <div class="app-arrow">→</div>
       </a>
-      <a class="app-card app-card--featured" href="https://themeet.pages.dev" target="_blank">
+      <a class="app-card app-card--featured" href="https://themeet.pages.dev" target="_blank" rel="noopener noreferrer">
         <div class="app-icon app-icon--meet">
           <svg viewBox="0 0 24 24" fill="currentColor">
             <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
@@ -2140,10 +2754,98 @@ console.log(`Sandbox created. ID: ${sandbox.id}`);</code></pre>
       </a>
     </div>
 
-    <a class="product-cta" href="https://beetaos.pages.dev" target="_blank">
+    <a class="product-cta" href="https://beetaos.pages.dev" target="_blank" rel="noopener noreferrer">
       Explore All Apps
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
     </a>
+  </div>
+</section>
+
+<!-- OFFICIAL PARTNERED SOFTWARE -->
+<section id="partners" class="partners-section">
+  <div class="partners-container">
+    <div class="ecosystem-header" style="margin-bottom: 56px;">
+      <span class="partners-badge">Official Partnership</span>
+      <h2>Official Partnered Software</h2>
+      <p class="ecosystem-subheader">Platforms we officially back and collaborate with to empower engineers, founders, and open-source builders.</p>
+    </div>
+
+    <div class="partner-card reveal">
+      <div class="partner-visual">
+        <div class="partner-logo-stage">
+          <div class="partner-logo-glow"></div>
+          <div class="partner-logo-frame">
+            <img src="netuark.jpg" alt="NeTuArk Official Logo">
+          </div>
+        </div>
+        <div class="partner-visual-label">Featured Partner</div>
+        <a class="partner-visual-link" href="https://netuark.pages.dev" target="_blank" rel="noopener noreferrer">netuark.pages.dev ↗</a>
+        <div class="partner-handshake">
+          <img src="logo.jpg" alt="Beeta">
+          <span class="partner-handshake-x">×</span>
+          <img src="netuark.jpg" alt="NeTuArk">
+          <span>Official Partner</span>
+        </div>
+      </div>
+
+      <div class="partner-details">
+        <div class="partner-title-row">
+          <h3>NeTuArk</h3>
+          <span class="partner-verified-label">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Official Partnered Software
+          </span>
+        </div>
+        <p class="partner-lead">
+          NeTuArk is a professional social platform and community hub built for software engineers, founders, and tech builders who build in public—connecting peers through verified proof-of-work, live roadmaps, and authentic technical discourse.
+        </p>
+
+        <div class="partner-features">
+          <div class="partner-feature">
+            <div class="partner-feature-head">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              <h4>Proof-of-Work Network</h4>
+            </div>
+            <p>Verified output with tech stack compositions, combined GitHub + NeTuArk heatmaps, and builder badges.</p>
+          </div>
+
+          <div class="partner-feature">
+            <div class="partner-feature-head">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 15V9a3 3 0 0 1 3-3h6"/></svg>
+              <h4>Interactive Roadmaps</h4>
+            </div>
+            <p>Share live development journeys, shipping milestones, and product goals openly in real time.</p>
+          </div>
+
+          <div class="partner-feature">
+            <div class="partner-feature-head">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <h4>Gated Messaging</h4>
+            </div>
+            <p>Protects builder inboxes from cold outreach to keep conversations focused and signal-rich.</p>
+          </div>
+
+          <div class="partner-feature">
+            <div class="partner-feature-head">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 12h6M12 9v6"/></svg>
+              <h4>NeTuArk AI &amp; Protection</h4>
+            </div>
+            <p>Integrated <code>@netuark_ai</code> architecture insights plus non-intrusive screenshot watermarking.</p>
+          </div>
+        </div>
+
+        <div class="partner-actions">
+          <a class="btn-partner-primary" href="https://netuark.pages.dev" target="_blank" rel="noopener noreferrer">
+            Visit NeTuArk
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a class="btn-partner-secondary" href="https://netuark.pages.dev/user/noywrit" target="_blank" rel="noopener noreferrer">
+            <img src="netuark.jpg" alt="" width="18" height="18" style="border-radius:4px;display:block;">
+            Follow Beeta on NeTuArk
+          </a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -2219,13 +2921,16 @@ console.log(`Sandbox created. ID: ${sandbox.id}`);</code></pre>
       <h2 style="font-family: var(--font-display); font-size: clamp(32px, 5vw, 48px); font-weight: 800; background: var(--gradient-text); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-top: 15px;">Contact Beeta</h2>
       <p style="color: var(--color-text-secondary); margin-top: 10px;">Our deep-tech engineering support team will respond to your queries within 24 hours.</p>
     </div>
-    <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+    <form id="contact-form" onsubmit="handleContactSubmit(event)">
       <input type="email" placeholder="Your business email address" required>
       <textarea placeholder="Describe your workspace requirements or deployment needs" required></textarea>
       <button class="product-cta" style="border: none; cursor: pointer; padding: 16px;">
         Send Secure Message
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 8px;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"/></svg>
       </button>
+      <div id="contact-status" class="form-status" role="status" aria-live="polite">
+        Message sent successfully! Our engineering team will respond within 24 hours.
+      </div>
     </form>
   </div>
 </section>
@@ -2241,6 +2946,7 @@ console.log(`Sandbox created. ID: ${sandbox.id}`);</code></pre>
       <ul>
         <li><a href="#beetaos">Beeta OS</a></li>
         <li><a href="#apps">Beeta Apps</a></li>
+        <li><a href="#partners">NeTuArk (Partner)</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -2267,14 +2973,14 @@ console.log(`Sandbox created. ID: ${sandbox.id}`);</code></pre>
       © 2023-2026 Beeta Technologies, Inc. All rights reserved. Beeta OS open-source software is licensed under GPL-3.0.
     </div>
     <div class="footer-socials">
-      <a href="https://x.com/BeetaTech" target="_blank" aria-label="Follow us on X">
+      <a href="https://x.com/BeetaTech" target="_blank" rel="noopener noreferrer" aria-label="Follow us on X">
         <svg viewBox="0 0 24 24" fill="currentColor">
           <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
         </svg>
       </a> 
-  <a href="https://netuark.pages.dev/user/noywrit" target="_blank" rel="noopener" aria-label="Follow us on Netuark">
-  <img src="netuark.jpg" alt="" width="18" height="18" style="display:block;border-radius:4px;">
-</a>
+      <a href="https://netuark.pages.dev/user/noywrit" target="_blank" rel="noopener noreferrer" aria-label="Follow us on NeTuArk">
+        <img src="netuark.jpg" alt="NeTuArk" width="18" height="18" style="display:block;border-radius:4px;">
+      </a>
     </div>
   </div>
 </footer>
@@ -2308,7 +3014,7 @@ function updateCursorLighting() {
   document.documentElement.style.setProperty('--mouse-y', mouseY + 'px');
 
   // Update card relative coordinates for localized specular spotlight
-  document.querySelectorAll('.bento-card, .product-content, .playground-card, .app-card, .testimonial-card, .compliance-card').forEach(function(card) {
+  document.querySelectorAll('.bento-card, .product-content, .playground-card, .app-card, .partner-card, .testimonial-card, .compliance-card').forEach(function(card) {
     const rect = card.getBoundingClientRect();
     const x = mouseX - rect.left;
     const y = mouseY - rect.top;
@@ -2321,7 +3027,7 @@ function updateCursorLighting() {
 requestAnimationFrame(updateCursorLighting);
 
 // 3D TILT PHYSICS FOR BENTO CARDS & CARDS
-document.querySelectorAll('.bento-card, .app-card, .compliance-card, .testimonial-card').forEach(function(card) {
+document.querySelectorAll('.bento-card, .app-card, .partner-card, .compliance-card, .testimonial-card').forEach(function(card) {
   card.addEventListener('mousemove', function(e) {
     const rect = card.getBoundingClientRect();
     const x = e.clientX - rect.left;
@@ -2392,18 +3098,37 @@ function runSandboxCode() {
   }, 1200);
 }
 
+// CONTACT FORM (Inline confirmation instead of alert)
+function handleContactSubmit(event) {
+  event.preventDefault();
+  const form = event.target;
+  const statusEl = document.getElementById('contact-status');
+  if (statusEl) {
+    statusEl.classList.add('visible');
+  }
+  form.reset();
+}
+
 // SPLASH SCREEN
 var splashEl = document.getElementById('splash');
-var splashVideo = splashEl.querySelector('video');
-
-splashVideo.addEventListener('ended', hideSplash);
-setTimeout(hideSplash, 4000);
+var splashHidden = false;
+if (splashEl) {
+  var splashVideo = splashEl.querySelector('video');
+  if (splashVideo) {
+    splashVideo.addEventListener('ended', hideSplash);
+    splashVideo.addEventListener('error', hideSplash);
+  }
+  setTimeout(hideSplash, 4000);
+}
 
 function hideSplash(){
-  if(splashEl){
+  if(splashEl && !splashHidden){
+    splashHidden = true;
     splashEl.classList.add('fade-out');
     setTimeout(function(){
-      splashEl.remove();
+      if(splashEl && splashEl.parentNode){
+        splashEl.remove();
+      }
     }, 1200);
   }
 }
@@ -2441,18 +3166,21 @@ window.addEventListener('scroll', function(){
 
 // WEBGL BACKGROUND
 function initWebGL(){
+  if (typeof THREE === 'undefined') return;
   const sections = document.querySelectorAll('.section-spacer');
 
   sections.forEach(function(section){
+    const width = section.offsetWidth || window.innerWidth;
+    const height = section.offsetHeight || 200;
     const canvas = document.createElement('canvas');
     canvas.className = 'webgl-canvas';
     section.insertBefore(canvas, section.firstChild);
 
     const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(75, section.offsetWidth / section.offsetHeight, 0.1, 1000);
+    const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
     const renderer = new THREE.WebGLRenderer({canvas: canvas, alpha: true, antialias: true});
 
-    renderer.setSize(section.offsetWidth, section.offsetHeight);
+    renderer.setSize(width, height);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     camera.position.z = 5;
 
@@ -2500,12 +3228,12 @@ function initWebGL(){
     // Glowing orbs
     const orbCount = 4;
     const orbs = [];
+    const orbColors = [0x00f0ff, 0xff00e5, 0x0066ff, 0xa855f7];
 
     for(let i = 0; i < orbCount; i++){
       const orbGeometry = new THREE.SphereGeometry(0.4, 20, 20);
-      const colors = [0x00f0ff, 0xff00e5, 0x0066ff, 0xa855f7];
       const orbMaterial = new THREE.MeshBasicMaterial({
-        color: colors[i],
+        color: orbColors[i],
         transparent: true,
         opacity: 0.2,
         blending: THREE.AdditiveBlending
@@ -2531,10 +3259,10 @@ function initWebGL(){
       stars.rotation.y += (targetRotY - stars.rotation.y) * 0.05;
       stars.rotation.x += (targetRotX - stars.rotation.x) * 0.05;
 
-      const positions = stars.geometry.attributes.position.array;
+      const starPositions = stars.geometry.attributes.position.array;
       for(let i = 0; i < starCount; i++){
         const offset = Math.sin(time * 3 + i) * 0.003;
-        positions[i * 3 + 1] += offset;
+        starPositions[i * 3 + 1] += offset;
       }
       stars.geometry.attributes.position.needsUpdate = true;
 
@@ -2550,6 +3278,7 @@ function initWebGL(){
     animate();
 
     window.addEventListener('resize', function(){
+      if (!section.offsetWidth || !section.offsetHeight) return;
       camera.aspect = section.offsetWidth / section.offsetHeight;
       camera.updateProjectionMatrix();
       renderer.setSize(section.offsetWidth, section.offsetHeight);
